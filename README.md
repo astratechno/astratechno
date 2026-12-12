@@ -30,6 +30,12 @@
   <img src="https://www.gitskins.com/api/section/pet-log?username=astratechno&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
 
+## Make something memorable
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=astratechno&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F160407682%3Fu%3D128219b9226d1083c17148b8101dfcdaaa4debb8%26v%3D4" alt="astratechno social visual" />
+</p>
+
 <a href="https://github.com/astratechno">GitHub</a>
 
-<sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=astratechno">GitSkins</a></sub>
+<p align="center"><sub>★ Astra Techno ★ · Creative portfolio generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
